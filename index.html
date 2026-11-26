@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LUKI 테스트</title>
+<style>
+:root{--bg:#f6f5f2;--surface:#fff;--text:#1d1c1a;--muted:#6b6862;--line:rgba(29,28,26,.1);--accent:#2f5d50;--on-accent:#fff;--warn:#8a4b14;--warn-bg:#fbf1e6}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--surface:#1d1c1b;--text:#eceae6;--muted:#a19d96;--line:rgba(236,234,230,.1);--accent:#e9e6df;--on-accent:#141413;--warn:#e8b27a;--warn-bg:#2a2118}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
+.logo{font-weight:600;font-size:20px;letter-spacing:.02em}
+.lang button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:4px 10px;font:inherit;font-size:14px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--text);border-color:var(--text)}
+h1{font-size:28px;line-height:1.3;font-weight:600;margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 28px}
+.download{display:inline-block;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500;border-radius:10px;padding:14px 22px}
+.meta{color:var(--muted);font-size:14px;margin:12px 0 36px}
+.note{background:var(--warn-bg);color:var(--warn);border-radius:12px;padding:16px 20px;margin-bottom:36px}
+.note ul{margin:0;padding-left:20px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:16px}
+h2{font-size:18px;font-weight:600;margin:0 0 8px}
+ol,ul{margin:0;padding-left:22px}
+li{margin:4px 0}
+footer{color:var(--muted);font-size:14px;margin-top:32px}
+[data-lang]{display:none}
+html[lang=ko] [data-lang=ko],html[lang=en] [data-lang=en]{display:block}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <span class="logo">LUKI</span>
+  <span class="lang"><button data-set="ko">한국어</button> <button data-set="en">English</button></span>
+</header>
+
+<div data-lang="ko">
+  <h1>LUKI 테스트 버전</h1>
+  <p class="lead">사진·영상·문서·녹음을 휴대폰 안에 암호화해서 잠가 두는 앱입니다. 계정도 서버도 없고, 내가 만든 패턴으로만 열립니다.</p>
+  <a class="download" href="https://drive.google.com/uc?export=download&amp;id=1zY5CTx-QTTTTMZOP2abBLPn5G5egaUm4">Android APK 다운로드</a>
+  <p class="meta">버전 1.0.0 · 4.8MB · Android 10 이상</p>
+  <div class="note"><ul>
+    <li><b>진짜 사진이나 중요한 파일은 넣지 마세요.</b> 정식 버전으로 바꿀 때 이 앱을 지워야 해서 안의 내용이 사라집니다.</li>
+    <li><b>패턴을 꼭 기억하세요.</b> 잊으면 아무도 열 수 없습니다.</li>
+    <li>테스트 버전은 무료로 100개까지 넣을 수 있고, Pro 결제는 동작하지 않습니다.</li>
+  </ul></div>
+  <section><h2>설치 방법</h2><ol>
+    <li>위 버튼으로 APK를 내려받고 파일을 누릅니다.</li>
+    <li>"출처를 알 수 없는 앱" 화면이 나오면 허용합니다.</li>
+    <li><b>설치</b>를 누릅니다. Play 프로텍트 경고가 나오면 "무시하고 설치"로 계속합니다.</li>
+  </ol></section>
+  <section><h2>해 봐 주실 것</h2><ol>
+    <li>"나의 금고 만들기" → 점 8개 이상을 이어 패턴 만들기</li>
+    <li>"가져오기"로 사진, 영상, 문서, 녹음을 넣고 열어 보기</li>
+    <li>"금고 잠그기" → 패턴으로 다시 열기</li>
+    <li>"백업과 복구" → "암호화 백업 만들기" → "휴대폰에 백업"</li>
+    <li>앱을 지우고 다시 설치 → "기존 백업에서 복원" → 파일이 다 돌아왔는지 확인</li>
+    <li>100개를 넘게 넣으면 어떻게 되는지</li>
+    <li>(선택) 설정에서 위장을 켜고, 계산기의 <code>=</code>를 1.2초 길게 눌러 열기</li>
+  </ol></section>
+  <section><h2>문제가 생기면</h2><p style="margin:0">이 링크를 보내 준 사람에게 메시지로 알려 주세요. 휴대폰 기종, Android 버전, 무엇을 하다가 생겼는지, 문제 화면 사진(앱 안은 스크린샷이 막혀 있으니 다른 폰으로)을 함께 보내 주시면 됩니다.</p></section>
+</div>
+
+<div data-lang="en">
+  <h1>LUKI test version</h1>
+  <p class="lead">LUKI keeps your photos, videos, documents and recordings encrypted on your phone. No account, no server. Only your pattern opens it.</p>
+  <a class="download" href="https://drive.google.com/uc?export=download&amp;id=1zY5CTx-QTTTTMZOP2abBLPn5G5egaUm4">Download Android APK</a>
+  <p class="meta">Version 1.0.0 · 4.8 MB · Android 10 or later</p>
+  <div class="note"><ul>
+    <li><b>Don't put real photos or important files in it.</b> Moving to the release version means uninstalling this one, and everything inside will be gone.</li>
+    <li><b>Remember your pattern.</b> If you forget it, nobody can open the vault.</li>
+    <li>This test version holds up to 100 items for free. Pro purchase does not work.</li>
+  </ul></div>
+  <section><h2>How to install</h2><ol>
+    <li>Download the APK with the button above and tap the file.</li>
+    <li>If you see "Install unknown apps", allow it.</li>
+    <li>Tap <b>Install</b>. If Play Protect warns you, continue with "Install anyway".</li>
+  </ol></section>
+  <section><h2>What to try</h2><ol>
+    <li>"Create my vault" → connect at least 8 dots</li>
+    <li>"Import" photos, videos, documents and recordings, then open them</li>
+    <li>"Lock vault" → open again with your pattern</li>
+    <li>"Backup &amp; recovery" → "Create encrypted backup" → "Back up to phone"</li>
+    <li>Uninstall and reinstall → "Restore an existing backup" → check everything came back</li>
+    <li>Try adding more than 100 items</li>
+    <li>(Optional) Turn on Disguise in settings, then hold the calculator's <code>=</code> for 1.2 s to open</li>
+  </ol></section>
+  <section><h2>If something goes wrong</h2><p style="margin:0">Message the person who sent you this link. Include your phone model, Android version, what you were doing, and a photo of the screen (screenshots are blocked inside the app, so use another phone).</p></section>
+</div>
+
+<footer>LUKI · test build, not for public release</footer>
+</main>
+<script>
+const html=document.documentElement;
+function setLang(l){html.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.set));
+setLang((navigator.language||'ko').startsWith('ko')?'ko':'en');
+</script>
+</body>
+</html>
